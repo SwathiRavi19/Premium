@@ -28,7 +28,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body className={`${inter.className} bg-background text-foreground antialiased`}>
         {loading && <LoadingScreen />}
-        <MotionConfig reducedMotion={useReducedMotion() ? "reduce" : "allow"}>
+        <MotionConfig reducedMotion="user">
           <SmoothScroll>
             {children}
           </SmoothScroll>
